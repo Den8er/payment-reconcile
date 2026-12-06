@@ -23,3 +23,5 @@ python -m pytest -q
 Read `reconcile.py` in order: CSV validation → unique payment IDs → aggregation by order → Excel export. A split payment can fully settle an order. Duplicate transaction IDs appear as review items and do not increase the order total. Input is positive USD cents, one currency per batch. Refunds and fuzzy matching are outside the demo.
 
 The `docs/` directory contains the static case study with sample results. Use the Python entry point above to work with your own inputs.
+
+Denis Matskov · Data Scientist & AI Trainer · [Portfolio](https://den8er.github.io/Den8er/?lang=en)
