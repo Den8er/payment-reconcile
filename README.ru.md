@@ -4,7 +4,7 @@
 
 Проследите путь каждого платежа от банковской выгрузки до заказа. Проверьте расхождения и скачайте готовый Excel.
 
-[![Сверка оплат](docs/preview.png)](https://den8er.github.io/payment-reconcile/?lang=ru)
+[![Сверка оплат](docs/preview-ru.png)](https://den8er.github.io/payment-reconcile/?lang=ru)
 
 ## Запустить сверку
 
